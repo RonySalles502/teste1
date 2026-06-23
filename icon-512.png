@@ -1,0 +1,38 @@
+{
+  "name": "Centro de Estudos TJ-CE 2026 — Lívia",
+  "short_name": "TJ-CE Lívia",
+  "description": "Versão personalizada do Centro de Estudos TJ-CE 2026 — cronograma condensado (25/06 a 09/08).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf2f8",
+  "theme_color": "#9f1239",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
